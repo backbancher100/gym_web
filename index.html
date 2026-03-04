@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IRON FORGE GYM — Sonipat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">IRON<span>FORGE</span></a>
+    <ul class="nav-links">
+      <li><a href="#info">Hours</a></li>
+      <li><a href="#machines">Equipment</a></li>
+      <li><a href="#membership">Plans</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#trainer">Owner</a></li>
+    </ul>
+    <button class="nav-cta btn-magnetic" onclick="openPayment()">JOIN NOW</button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="scan-lines"></div>
+    <div class="hero-content">
+      <div class="hero-tag"><span class="orb"></span>Est. 2018 &nbsp;·&nbsp; Sonipat, Haryana</div>
+      <h1 class="hero-title">
+        <span class="glitch" data-text="FORGE">FORGE</span><br/>
+        <span class="hero-title-accent glitch" data-text="YOUR LIMITS">YOUR LIMITS</span>
+      </h1>
+      <p class="hero-sub">Where iron meets will. India's most intense training facility — built for those who refuse to stay average.</p>
+      <div class="hero-btns">
+        <button class="btn-primary btn-magnetic" onclick="openPayment()">
+          <span>Pay Membership Fee</span>
+          <div class="btn-shine"></div>
+        </button>
+        <a href="#machines" class="btn-ghost btn-magnetic">
+          <span>View Equipment</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num" data-target="80">0<span>+</span></div>
+        <div class="stat-label">Machines</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="1200">0<span>+</span></div>
+        <div class="stat-label">Members</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="6">0<span>yrs</span></div>
+        <div class="stat-label">Experience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="3">0<span>✦</span></div>
+        <div class="stat-label">Trainers</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span class="ticker-item">World Class Equipment</span>
+      <span class="ticker-item">Open 7 Days a Week</span>
+      <span class="ticker-item">Professional Trainers</span>
+      <span class="ticker-item">State of the Art Facility</span>
+      <span class="ticker-item">Transform Your Body</span>
+      <span class="ticker-item">World Class Equipment</span>
+      <span class="ticker-item">Open 7 Days a Week</span>
+      <span class="ticker-item">Professional Trainers</span>
+      <span class="ticker-item">State of the Art Facility</span>
+      <span class="ticker-item">Transform Your Body</span>
+    </div>
+  </div>
+
+  <!-- INFO -->
+  <section id="info">
+    <div class="section-header">
+      <div class="section-tag">Gym Info</div>
+      <h2 class="section-title">Know Before You Go</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="info-grid">
+
+      <div class="glass-card" data-tilt>
+        <div class="card-glow"></div>
+        <div class="info-icon">🕐</div>
+        <div class="info-label">Operating Hours</div>
+        <div class="info-title-sm">We're Open</div>
+        <div id="live-status" class="status-badge">
+          <span class="status-dot"></span>
+          <span id="status-text">Checking...</span>
+        </div>
+        <div class="hours-list">
+          <div class="hours-row"><span class="hours-day">Monday – Friday</span><span class="hours-time">5:00 AM – 11:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">5:00 AM – 10:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time">6:00 AM – 9:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Public Holidays</span><span class="hours-time closed">8:00 AM – 6:00 PM</span></div>
+        </div>
+      </div>
+
+      <div class="glass-card" data-tilt>
+        <div class="card-glow"></div>
+        <div class="info-icon">📞</div>
+        <div class="info-label">Contact &amp; Support</div>
+        <div class="info-title-sm">Reach Us</div>
+        <div class="contact-list">
+          <div class="contact-row"><span class="contact-badge">Phone</span><a href="tel:+919812345678">+91 98123 45678</a></div>
+          <div class="contact-row"><span class="contact-badge">Alt</span><a href="tel:+911234567890">+91 12345 67890</a></div>
+          <div class="contact-row"><span class="contact-badge">Email</span><a href="mailto:info@ironforge.in">info@ironforge.in</a></div>
+          <div class="contact-row"><span class="contact-badge wa">WA</span><a href="https://wa.me/919812345678" class="wa-link">Chat on WhatsApp →</a></div>
+        </div>
+      </div>
+
+      <div class="glass-card" data-tilt>
+        <div class="card-glow"></div>
+        <div class="info-icon">⚡</div>
+        <div class="info-label">Facilities</div>
+        <div class="info-title-sm">Amenities</div>
+        <div class="amenity-grid">
+          <div class="amenity-item"><span class="amenity-dot"></span>AC Zone</div>
+          <div class="amenity-item"><span class="amenity-dot"></span>Locker Rooms</div>
+          <div class="amenity-item"><span class="amenity-dot"></span>Free Parking</div>
+          <div class="amenity-item"><span class="amenity-dot"></span>Diet Consult</div>
+          <div class="amenity-item"><span class="amenity-dot"></span>Protein Bar</div>
+          <div class="amenity-item"><span class="amenity-dot"></span>High Speed WiFi</div>
+          <div class="amenity-item"><span class="amenity-dot"></span>CCTV Security</div>
+          <div class="amenity-item"><span class="amenity-dot"></span>Steam Room</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MACHINES -->
+  <section id="machines">
+    <div class="section-header">
+      <div class="section-tag">Equipment</div>
+      <h2 class="section-title">Our Machines</h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="flip-hint">↻ Hover over cards to see muscle info</p>
+    <div class="machines-grid">
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">01</div><div class="machine-emoji">🏋️</div><div class="machine-name">Power Rack</div><div class="machine-desc">Olympic-grade with safety bars. Squats, bench press &amp; overhead press.</div><span class="machine-tag">Strength</span></div><div class="flip-back"><div class="back-title">Power Rack</div><div class="back-muscles">Muscles: Quads, Chest, Shoulders, Back</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:90%"></div></div></div><div class="back-tip">💡 Always set safety bars at correct height before lifting.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">02</div><div class="machine-emoji">🔩</div><div class="machine-name">Smith Machine</div><div class="machine-desc">Guided barbell for controlled lifts. Ideal for beginners &amp; compound moves.</div><span class="machine-tag">Strength</span></div><div class="flip-back"><div class="back-title">Smith Machine</div><div class="back-muscles">Muscles: Full Body Compound</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:75%"></div></div></div><div class="back-tip">💡 Great for isolating movement patterns safely.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">03</div><div class="machine-emoji">🚴</div><div class="machine-name">Spin Bike</div><div class="machine-desc">Premium spin bikes with digital resistance for endurance training.</div><span class="machine-tag">Cardio</span></div><div class="flip-back"><div class="back-title">Spin Bike</div><div class="back-muscles">Muscles: Quads, Glutes, Calves, Core</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:70%"></div></div></div><div class="back-tip">💡 Burns up to 600 calories per 45-min session.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">04</div><div class="machine-emoji">🏃</div><div class="machine-name">Treadmill</div><div class="machine-desc">Commercial-grade with 15% incline &amp; heart rate monitors.</div><span class="machine-tag">Cardio</span></div><div class="flip-back"><div class="back-title">Treadmill</div><div class="back-muscles">Muscles: Legs, Core, Cardiovascular</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:65%"></div></div></div><div class="back-tip">💡 Incline walking burns more fat than flat running.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">05</div><div class="machine-emoji">🦵</div><div class="machine-name">Leg Press</div><div class="machine-desc">45° plate-loaded with safety lock. Targets quads, glutes &amp; hamstrings.</div><span class="machine-tag">Lower Body</span></div><div class="flip-back"><div class="back-title">Leg Press</div><div class="back-muscles">Muscles: Quads, Glutes, Hamstrings</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:85%"></div></div></div><div class="back-tip">💡 Wider stance targets glutes more effectively.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">06</div><div class="machine-emoji">💪</div><div class="machine-name">Cable Crossover</div><div class="machine-desc">Dual-sided cable with full height adjustment. Endless exercise variations.</div><span class="machine-tag">Functional</span></div><div class="flip-back"><div class="back-title">Cable Crossover</div><div class="back-muscles">Muscles: Chest, Shoulders, Arms, Back</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:80%"></div></div></div><div class="back-tip">💡 Constant tension throughout full range of motion.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">07</div><div class="machine-emoji">🏊</div><div class="machine-name">Rowing Machine</div><div class="machine-desc">Air-resistance rowing for full-body cardio &amp; back development.</div><span class="machine-tag">Cardio</span></div><div class="flip-back"><div class="back-title">Rowing Machine</div><div class="back-muscles">Muscles: Back, Arms, Core, Legs</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:75%"></div></div></div><div class="back-tip">💡 Engages 86% of all muscle groups simultaneously.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">08</div><div class="machine-emoji">⬆️</div><div class="machine-name">Lat Pulldown</div><div class="machine-desc">Wide-grip lat pulldown for back width. Multiple attachment options.</div><span class="machine-tag">Upper Body</span></div><div class="flip-back"><div class="back-title">Lat Pulldown</div><div class="back-muscles">Muscles: Lats, Rhomboids, Biceps</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:70%"></div></div></div><div class="back-tip">💡 Pull to upper chest, not behind the neck.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">09</div><div class="machine-emoji">🦾</div><div class="machine-name">Chest Press</div><div class="machine-desc">Plate-loaded &amp; selectorized chest press for full pec development.</div><span class="machine-tag">Upper Body</span></div><div class="flip-back"><div class="back-title">Chest Press</div><div class="back-muscles">Muscles: Pectorals, Triceps, Deltoids</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:80%"></div></div></div><div class="back-tip">💡 Focus on full stretch at the bottom of movement.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">10</div><div class="machine-emoji">🔄</div><div class="machine-name">Elliptical</div><div class="machine-desc">Low-impact full-body cardio. Adjustable resistance &amp; stride length.</div><span class="machine-tag">Cardio</span></div><div class="flip-back"><div class="back-title">Elliptical</div><div class="back-muscles">Muscles: Full Body, Low Impact</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:60%"></div></div></div><div class="back-tip">💡 Perfect for joint-friendly cardio sessions.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">11</div><div class="machine-emoji">🏗️</div><div class="machine-name">Hack Squat</div><div class="machine-desc">Angled hack squat targeting quads without lower back stress.</div><span class="machine-tag">Lower Body</span></div><div class="flip-back"><div class="back-title">Hack Squat</div><div class="back-muscles">Muscles: Quads, Glutes, Adductors</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:85%"></div></div></div><div class="back-tip">💡 Feet placement changes muscle activation zone.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">12</div><div class="machine-emoji">🎯</div><div class="machine-name">Pec Deck</div><div class="machine-desc">Isolated chest fly for inner pec development. Adjustable arm width.</div><span class="machine-tag">Upper Body</span></div><div class="flip-back"><div class="back-title">Pec Deck</div><div class="back-muscles">Muscles: Inner Chest, Anterior Deltoid</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:65%"></div></div></div><div class="back-tip">💡 Squeeze hard at peak contraction for best results.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">13</div><div class="machine-emoji">🔋</div><div class="machine-name">Seated Row</div><div class="machine-desc">Cable row for back thickness. Chest pad for strict controlled form.</div><span class="machine-tag">Upper Body</span></div><div class="flip-back"><div class="back-title">Seated Row</div><div class="back-muscles">Muscles: Mid Back, Lats, Rear Delts</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:70%"></div></div></div><div class="back-tip">💡 Keep elbows close to body for max lat activation.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">14</div><div class="machine-emoji">⬇️</div><div class="machine-name">Leg Curl</div><div class="machine-desc">Lying &amp; seated hamstring curl for isolated posterior chain work.</div><span class="machine-tag">Lower Body</span></div><div class="flip-back"><div class="back-title">Leg Curl</div><div class="back-muscles">Muscles: Hamstrings, Calves</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:60%"></div></div></div><div class="back-tip">💡 Flex toes toward shins for deeper stretch.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">15</div><div class="machine-emoji">🧲</div><div class="machine-name">Dumbbells 2–60kg</div><div class="machine-desc">Full rubber hex dumbbell rack. 2 kg to 60 kg, neatly organized.</div><span class="machine-tag">Free Weights</span></div><div class="flip-back"><div class="back-title">Dumbbells</div><div class="back-muscles">Muscles: Any — Maximum Versatility</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:95%"></div></div></div><div class="back-tip">💡 Free weights engage more stabilizer muscles than machines.</div></div></div></div>
+
+      <div class="flip-card"><div class="flip-inner"><div class="flip-front"><div class="machine-num">16</div><div class="machine-emoji">🏆</div><div class="machine-name">Olympic Barbells</div><div class="machine-desc">Competition-grade 20kg bars &amp; bumper plates up to 250kg capacity.</div><span class="machine-tag">Free Weights</span></div><div class="flip-back"><div class="back-title">Olympic Barbells</div><div class="back-muscles">Muscles: Full Body Powerlifting</div><div class="back-level"><span>Intensity</span><div class="level-bar"><div class="level-fill" style="width:100%"></div></div></div><div class="back-tip">💡 The gold standard for building raw strength and power.</div></div></div></div>
+
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP -->
+  <section id="membership">
+    <div class="section-header">
+      <div class="section-tag">Pricing</div>
+      <h2 class="section-title">Membership Plans</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="plans-grid">
+
+      <div class="plan-card" data-tilt>
+        <div class="plan-number">01</div>
+        <div class="plan-name">Basic</div>
+        <div class="plan-price"><sup>₹</sup>999<span>/mo</span></div>
+        <div class="plan-period">Billed Monthly</div>
+        <ul class="plan-features">
+          <li>Gym Floor Access</li><li>Cardio Equipment</li><li>Locker Room</li>
+          <li>1 Free Induction Session</li><li class="no">Personal Training</li>
+          <li class="no">Diet Plan</li><li class="no">Protein Supplements</li>
+        </ul>
+        <button class="btn-plan btn-magnetic" onclick="openPaymentPlan('Basic',999)">Select Plan</button>
+      </div>
+
+      <div class="plan-card plan-featured" data-tilt>
+        <div class="plan-badge">⚡ Most Popular</div>
+        <div class="plan-number">02</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price"><sup>₹</sup>1799<span>/mo</span></div>
+        <div class="plan-period">Billed Monthly</div>
+        <ul class="plan-features">
+          <li>Full Gym Access</li><li>All Cardio Equipment</li><li>Locker Room + Towel</li>
+          <li>3 PT Sessions / Month</li><li>Personalised Diet Plan</li>
+          <li>Progress Tracking</li><li class="no">Protein Supplements</li>
+        </ul>
+        <button class="btn-primary btn-magnetic" onclick="openPaymentPlan('Pro',1799)" style="width:100%;margin-top:8px;justify-content:center;display:flex;">Select Plan</button>
+      </div>
+
+      <div class="plan-card plan-elite" data-tilt>
+        <div class="plan-badge-gold">👑 Elite</div>
+        <div class="plan-number">03</div>
+        <div class="plan-name">Elite</div>
+        <div class="plan-price gold-price"><sup>₹</sup>2999<span>/mo</span></div>
+        <div class="plan-period">Billed Monthly</div>
+        <ul class="plan-features">
+          <li>Unlimited Full Access</li><li>All Cardio Equipment</li><li>Premium Locker Room</li>
+          <li>Daily PT Sessions</li><li>Custom Diet + Macros</li>
+          <li>Body Composition Analysis</li><li>Monthly Protein Pack</li>
+        </ul>
+        <button class="btn-gold btn-magnetic" onclick="openPaymentPlan('Elite',2999)">Select Plan</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location">
+    <div class="section-header">
+      <div class="section-tag">Find Us</div>
+      <h2 class="section-title">Our Location</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="location-grid">
+      <div class="map-box">
+        <div class="map-grid-bg"></div>
+        <div class="map-pin-wrap">
+          <div class="map-pin-dot"></div>
+          <div class="map-pin-ring"></div>
+          <div class="map-pin-ring2"></div>
+        </div>
+        <div class="map-label">IRON FORGE GYM</div>
+        <div class="map-address">Plot 14, Sector 5, Sonipat, Haryana</div>
+        <a href="https://maps.google.com/?q=Sonipat+Haryana" target="_blank" class="map-btn btn-magnetic">Open Google Maps →</a>
+      </div>
+      <div class="location-info">
+        <div class="loc-item"><div class="loc-icon-box">🏢</div><div><div class="loc-label">Address</div><div class="loc-value">Plot No. 14, Industrial Area, Sector 5</div><div class="loc-sub">Sonipat, Haryana – 131001, India</div></div></div>
+        <div class="loc-item"><div class="loc-icon-box">🚂</div><div><div class="loc-label">Nearest Transport</div><div class="loc-value">Sonipat Railway Station – 1.5 km</div><div class="loc-sub">Delhi-Ambala Highway (NH-44) – 800m</div></div></div>
+        <div class="loc-item"><div class="loc-icon-box">🅿️</div><div><div class="loc-label">Parking</div><div class="loc-value">Free Parking Available</div><div class="loc-sub">Two-wheeler &amp; four-wheeler on site</div></div></div>
+        <div class="loc-item"><div class="loc-icon-box">📌</div><div><div class="loc-label">Landmark</div><div class="loc-value">Near Model Town Chowk, Sonipat</div><div class="loc-sub">Opposite to Central Bank ATM</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OWNER -->
+  <section id="trainer">
+    <div class="section-header">
+      <div class="section-tag">Leadership</div>
+      <h2 class="section-title">Meet The Owner</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="owner-3d-card" data-tilt>
+      <div class="owner-glow"></div>
+      <div class="owner-avatar-box">
+        <div class="owner-avatar-ring"></div>
+        <div class="owner-avatar">💪</div>
+      </div>
+      <div class="owner-info">
+        <div class="owner-role">Founder &amp; Head Coach</div>
+        <div class="owner-name">RAJESH KUMAR</div>
+        <div class="owner-credentials">
+          <span class="cred-tag">CSCS Certified</span>
+          <span class="cred-tag">15+ Years</span>
+          <span class="cred-tag">Powerlifting Champion</span>
+        </div>
+        <div class="owner-bio">With over 15 years in fitness and strength conditioning, Rajesh built Iron Forge Gym with one mission: create a space where real results happen. Certified strength coach, ex-national powerlifting competitor, and passionate about transforming lives through discipline and hard work.</div>
+        <div class="owner-contacts">
+          <a href="tel:+919812345678" class="owner-contact-btn">📞 +91 98123 45678</a>
+          <a href="https://wa.me/919812345678" class="owner-contact-btn wa-btn">💬 WhatsApp</a>
+          <a href="mailto:rajesh@ironforge.in" class="owner-contact-btn">✉ rajesh@ironforge.in</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-logo">IRON<span>FORGE</span></div>
+      <div class="footer-tagline">Where iron meets will.</div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Iron Forge Gym · Sonipat, Haryana · Est. 2018</div>
+      <div style="color:var(--red);font-size:13px;">Built for those who never quit.</div>
+    </div>
+  </footer>
+
+  <!-- PAYMENT MODAL -->
+  <div class="modal-overlay" id="paymentModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <div class="modal-tag">Iron Forge Gym</div>
+          <div class="modal-title">Pay Gym Fee</div>
+        </div>
+        <button class="modal-close" onclick="closePayment()">✕</button>
+      </div>
+      <div id="paymentForm" class="modal-body">
+        <div class="form-grid-2">
+          <div class="form-row"><label class="form-label">Full Name</label><input type="text" class="form-input" id="payName" placeholder="Your full name"/></div>
+          <div class="form-row"><label class="form-label">Phone Number</label><input type="tel" class="form-input" id="payPhone" placeholder="+91 00000 00000"/></div>
+        </div>
+        <div class="form-row"><label class="form-label">Email Address</label><input type="email" class="form-input" id="payEmail" placeholder="you@email.com"/></div>
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label class="form-label">Membership Plan</label>
+            <select class="form-select" id="payPlan" onchange="updateTotal()">
+              <option value="999">Basic — ₹999/mo</option>
+              <option value="1799" selected>Pro — ₹1799/mo</option>
+              <option value="2999">Elite — ₹2999/mo</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label class="form-label">Duration</label>
+            <select class="form-select" id="payDuration" onchange="updateTotal()">
+              <option value="1">1 Month</option>
+              <option value="3">3 Months (5% off)</option>
+              <option value="6">6 Months (10% off)</option>
+              <option value="12">12 Months (15% off)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <label class="form-label">Payment Method</label>
+          <select class="form-select" id="payMethod">
+            <option>UPI (GPay / PhonePe / Paytm)</option>
+            <option>Credit / Debit Card</option>
+            <option>Net Banking</option>
+            <option>Cash at Counter</option>
+          </select>
+        </div>
+        <div class="payment-summary">
+          <div><div class="summary-label">Total Due</div><div class="summary-discount" id="discount-info">No discount</div></div>
+          <div class="summary-amount" id="payTotal">₹1,799</div>
+        </div>
+        <button class="btn-pay btn-magnetic" onclick="processPayment()">
+          <span>Confirm &amp; Pay Now</span>
+          <div class="btn-shine"></div>
+        </button>
+      </div>
+      <div class="success-screen" id="successMsg">
+        <div class="success-anim">✅</div>
+        <div class="success-title">Payment Successful!</div>
+        <div class="success-body">Welcome to Iron Forge Gym!<br/>Your membership is now active. Details sent to your phone &amp; email.</div>
+        <button class="btn-primary btn-magnetic" style="margin-top:28px;display:inline-flex;justify-content:center;" onclick="closePayment()">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
